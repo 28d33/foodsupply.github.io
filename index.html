@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshLink AI — Smart Food Supply Chain Platform</title>
+  <meta name="description" content="FreshLink AI connects food suppliers with restaurants, hotels, and catering services to reduce waste and unlock new revenue by redistributing near-expiry quality produce at competitive rates." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ====== NAVIGATION ====== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo" id="logo-link">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">FreshLink <span class="logo-ai">AI</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#early-access" class="nav-cta">Get Early Access</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ====== HERO SECTION ====== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="badge animate-in" style="animation-delay:0.1s">
+        <span class="badge-dot"></span> AI-Powered Food Intelligence
+      </div>
+      <h1 class="hero-title animate-in" style="animation-delay:0.2s">
+        Turn Near-Expiry Food Into
+        <span class="gradient-text">Pure Profit</span>
+      </h1>
+      <p class="hero-subtitle animate-in" style="animation-delay:0.35s">
+        FreshLink AI bridges the gap between food suppliers with surplus inventory and restaurants, hotels & catering services — creating a smarter, zero-waste supply chain powered by real-time AI matching.
+      </p>
+      <div class="hero-actions animate-in" style="animation-delay:0.5s">
+        <a href="#early-access" class="btn btn-primary" id="hero-cta">
+          <span>Request Early Access</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#how-it-works" class="btn btn-secondary" id="hero-learn">
+          <span>See How It Works</span>
+        </a>
+      </div>
+      <div class="hero-stats animate-in" style="animation-delay:0.65s">
+        <div class="stat">
+          <span class="stat-number" data-target="40">0</span><span class="stat-unit">%</span>
+          <span class="stat-label">Food Waste Reduced</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="3">0</span><span class="stat-unit">x</span>
+          <span class="stat-label">More Revenue Streams</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="60">0</span><span class="stat-unit">%</span>
+          <span class="stat-label">Cost Savings for Buyers</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual animate-in" style="animation-delay:0.3s">
+      <div class="hero-img-wrapper">
+        <img src="assets/hero_food_supply.png" alt="FreshLink AI Dashboard" class="hero-img" />
+        <div class="hero-img-glow"></div>
+        <div class="floating-card card-1">
+          <span class="card-icon">🧠</span>
+          <div>
+            <div class="card-title">AI Match Found</div>
+            <div class="card-sub">3 buyers nearby • Tomatoes 48kg</div>
+          </div>
+        </div>
+        <div class="floating-card card-2">
+          <span class="card-icon">⚡</span>
+          <div>
+            <div class="card-title">Deal Closed</div>
+            <div class="card-sub">₹4,200 saved • 0 kg wasted</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ====== TICKER / MARQUEE ====== -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>🍅 Tomatoes — 2 days left — 48% OFF</span>
+      <span>🥦 Broccoli — 1 day left — 55% OFF</span>
+      <span>🧀 Cheddar Cheese — 3 days left — 40% OFF</span>
+      <span>🍞 Artisan Bread — 1 day left — 70% OFF</span>
+      <span>🥩 Premium Beef — 2 days left — 50% OFF</span>
+      <span>🍋 Lemons — 3 days left — 35% OFF</span>
+      <span>🥛 Fresh Milk — 2 days left — 45% OFF</span>
+      <span>🍇 Grapes — 1 day left — 60% OFF</span>
+      <span>🥕 Carrots — 3 days left — 30% OFF</span>
+      <span>🍅 Tomatoes — 2 days left — 48% OFF</span>
+      <span>🥦 Broccoli — 1 day left — 55% OFF</span>
+      <span>🧀 Cheddar Cheese — 3 days left — 40% OFF</span>
+      <span>🍞 Artisan Bread — 1 day left — 70% OFF</span>
+      <span>🥩 Premium Beef — 2 days left — 50% OFF</span>
+      <span>🍋 Lemons — 3 days left — 35% OFF</span>
+      <span>🥛 Fresh Milk — 2 days left — 45% OFF</span>
+      <span>🍇 Grapes — 1 day left — 60% OFF</span>
+      <span>🥕 Carrots — 3 days left — 30% OFF</span>
+    </div>
+  </div>
+
+  <!-- ====== HOW IT WORKS ====== -->
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Process</div>
+        <h2>How <span class="gradient-text">FreshLink AI</span> Works</h2>
+        <p>A seamless three-step loop that keeps food in kitchens and money in pockets.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card" id="step-1">
+          <div class="step-number">01</div>
+          <div class="step-icon-wrap">
+            <span class="step-icon">📦</span>
+          </div>
+          <h3>List Near-Expiry Stock</h3>
+          <p>Suppliers list food items expiring within 1–3 days. Our AI instantly scans and verifies quality, quantity and pricing.</p>
+          <div class="step-arrow">→</div>
+        </div>
+        <div class="step-card" id="step-2">
+          <div class="step-number">02</div>
+          <div class="step-icon-wrap">
+            <span class="step-icon">🤖</span>
+          </div>
+          <h3>AI Matches Buyers</h3>
+          <p>Our engine matches listings with nearby restaurants, hotels & caterers based on location, cuisine type, order volume, and budget.</p>
+          <div class="step-arrow">→</div>
+        </div>
+        <div class="step-card" id="step-3">
+          <div class="step-number">03</div>
+          <div class="step-icon-wrap">
+            <span class="step-icon">🤝</span>
+          </div>
+          <h3>Deal, Deliver, Earn</h3>
+          <p>Both parties confirm the deal on platform. Delivery logistics are coordinated and payment is secured — zero food wasted.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== BENEFITS ====== -->
+  <section class="section section-dark" id="benefits">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Win-Win</div>
+        <h2>Benefits for <span class="gradient-text">Everyone</span></h2>
+        <p>Whether you're a supplier clearing surplus or a buyer sourcing quality ingredients at a fraction of the cost.</p>
+      </div>
+      <div class="benefits-grid">
+        <!-- Suppliers -->
+        <div class="benefit-column" id="benefit-suppliers">
+          <div class="benefit-header">
+            <span class="benefit-emoji">🏭</span>
+            <h3>For Suppliers</h3>
+            <span class="benefit-tag">Farms · Warehouses · Distributors</span>
+          </div>
+          <ul class="benefit-list">
+            <li>
+              <span class="check">✓</span>
+              <div>
+                <strong>New Revenue Stream</strong>
+                <p>Turn inventory that would be a loss into a profitable sale before expiry.</p>
+              </div>
+            </li>
+            <li>
+              <span class="check">✓</span>
+              <div>
+                <strong>Reduce Write-Offs</strong>
+                <p>Stop absorbing the cost of expired stock — offload it smartly and legally.</p>
+              </div>
+            </li>
+            <li>
+              <span class="check">✓</span>
+              <div>
+                <strong>Real-Time Demand Insights</strong>
+                <p>AI tells you what buyers near you need most so you can plan smarter.</p>
+              </div>
+            </li>
+            <li>
+              <span class="check">✓</span>
+              <div>
+                <strong>Sustainability Credits</strong>
+                <p>Earn green-brand recognition and ESG reporting credits automatically.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Divider -->
+        <div class="benefit-divider"></div>
+
+        <!-- Buyers -->
+        <div class="benefit-column" id="benefit-buyers">
+          <div class="benefit-header">
+            <span class="benefit-emoji">🍽️</span>
+            <h3>For Buyers</h3>
+            <span class="benefit-tag">Restaurants · Hotels · Catering</span>
+          </div>
+          <ul class="benefit-list">
+            <li>
+              <span class="check check-gold">✓</span>
+              <div>
+                <strong>Up to 60% Cost Savings</strong>
+                <p>Source fresh, quality ingredients at deep discounts without compromising standards.</p>
+              </div>
+            </li>
+            <li>
+              <span class="check check-gold">✓</span>
+              <div>
+                <strong>AI-Curated Listings</strong>
+                <p>See only what's relevant to your kitchen — filtered by cuisine, quantity & proximity.</p>
+              </div>
+            </li>
+            <li>
+              <span class="check check-gold">✓</span>
+              <div>
+                <strong>Same-Day Delivery Options</strong>
+                <p>Fast logistics integration ensures ingredients arrive before service time.</p>
+              </div>
+            </li>
+            <li>
+              <span class="check check-gold">✓</span>
+              <div>
+                <strong>Quality Guarantee</strong>
+                <p>Every listing is AI-verified and covered by our FreshLink quality pledge.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FEATURES ====== -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Platform</div>
+        <h2>Powered by <span class="gradient-text">Intelligent AI</span></h2>
+        <p>Every feature is engineered to make the exchange of near-expiry food fast, safe, and profitable.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" id="feat-1">
+          <div class="feature-icon">🧠</div>
+          <h4>Smart Expiry Matching</h4>
+          <p>AI predicts the best buyer-seller match based on food type, expiry window, location, and historical demand patterns.</p>
+        </div>
+        <div class="feature-card feat-highlight" id="feat-2">
+          <div class="feature-icon">📊</div>
+          <h4>Live Market Pricing</h4>
+          <p>Dynamic pricing engine suggests the optimal discount rate to ensure quick sale while maximizing your recovery value.</p>
+        </div>
+        <div class="feature-card" id="feat-3">
+          <div class="feature-icon">🛡️</div>
+          <h4>Quality Verification</h4>
+          <p>Suppliers upload photos and batch data. AI cross-checks freshness signals to certify every listing before it goes live.</p>
+        </div>
+        <div class="feature-card" id="feat-4">
+          <div class="feature-icon">🔔</div>
+          <h4>Instant Alerts</h4>
+          <p>Restaurants get push notifications the moment a matching listing is posted — first-mover gets the best deals.</p>
+        </div>
+        <div class="feature-card" id="feat-5">
+          <div class="feature-icon">📦</div>
+          <h4>Logistics Integration</h4>
+          <p>Seamlessly connect with local delivery providers. One click to schedule a same-day pickup or drop.</p>
+        </div>
+        <div class="feature-card" id="feat-6">
+          <div class="feature-icon">📈</div>
+          <h4>Analytics Dashboard</h4>
+          <p>Track savings, sustainability impact, waste reduction, and revenue recovered — all in one powerful dashboard.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SOCIAL PROOF / IMPACT ====== -->
+  <section class="section section-impact" id="impact">
+    <div class="container">
+      <div class="impact-content">
+        <div class="impact-text">
+          <div class="section-tag">Our Mission</div>
+          <h2>Every Kilogram Saved is a <span class="gradient-text">Win for the Planet</span></h2>
+          <p>India alone wastes ₹1.5 lakh crore worth of food annually. FreshLink AI is on a mission to redirect this loss into economic value for businesses and environmental benefit for all.</p>
+          <div class="impact-metrics">
+            <div class="impact-metric">
+              <span class="metric-val">1.3B</span>
+              <span class="metric-label">Tonnes of food wasted globally/year</span>
+            </div>
+            <div class="impact-metric">
+              <span class="metric-val">8%</span>
+              <span class="metric-label">Of global greenhouse gas emissions</span>
+            </div>
+            <div class="impact-metric">
+              <span class="metric-val">₹1.5L Cr</span>
+              <span class="metric-label">Lost annually in India alone</span>
+            </div>
+          </div>
+        </div>
+        <div class="impact-visual">
+          <img src="assets/food_waste_prevention.png" alt="AI food waste prevention" class="impact-img" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== EARLY ACCESS FORM ====== -->
+  <section class="section" id="early-access">
+    <div class="container">
+      <div class="form-wrapper">
+        <div class="form-left">
+          <div class="section-tag">Limited Spots</div>
+          <h2>Get <span class="gradient-text">Early Access</span></h2>
+          <p>Join our founding cohort of suppliers and buyers shaping the future of food distribution. Early members get:</p>
+          <ul class="perks-list">
+            <li><span class="perk-icon">🎯</span> Priority onboarding & dedicated support</li>
+            <li><span class="perk-icon">💸</span> Zero platform fees for first 6 months</li>
+            <li><span class="perk-icon">🏅</span> Founding Member badge & lifetime discounts</li>
+            <li><span class="perk-icon">📊</span> Free AI analytics reports (worth ₹15,000/mo)</li>
+            <li><span class="perk-icon">🔔</span> First access to new features & AI tools</li>
+          </ul>
+          <div class="form-counter">
+            <div class="counter-bar">
+              <div class="counter-fill" style="width: 68%"></div>
+            </div>
+            <span><strong>136 of 200</strong> early access spots claimed</span>
+          </div>
+        </div>
+
+        <div class="form-right">
+          <form id="earlyAccessForm" class="ea-form" novalidate>
+            <div class="form-group">
+              <label for="full-name">Full Name *</label>
+              <input type="text" id="full-name" name="fullName" placeholder="e.g. Arjun Sharma" required autocomplete="name" />
+              <span class="form-error" id="error-name"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Business Email *</label>
+              <input type="email" id="email" name="email" placeholder="you@company.com" required autocomplete="email" />
+              <span class="form-error" id="error-email"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required autocomplete="tel" />
+              <span class="form-error" id="error-phone"></span>
+            </div>
+            <div class="form-group">
+              <label for="business-type">I am a *</label>
+              <select id="business-type" name="businessType" required>
+                <option value="" disabled selected>Select your role</option>
+                <option value="supplier">Supplier / Farmer / Distributor</option>
+                <option value="restaurant">Restaurant Owner</option>
+                <option value="hotel">Hotel / Hospitality Business</option>
+                <option value="catering">Catering Service</option>
+                <option value="cloud-kitchen">Cloud Kitchen</option>
+                <option value="other">Other</option>
+              </select>
+              <span class="form-error" id="error-type"></span>
+            </div>
+            <div class="form-group">
+              <label for="business-name">Business / Organization Name *</label>
+              <input type="text" id="business-name" name="businessName" placeholder="Broadmann limited" required />
+              <span class="form-error" id="error-biz"></span>
+            </div>
+            <div class="form-group">
+              <label for="city">City / Location *</label>
+              <input type="text" id="city" name="city" placeholder="Bangalore" required />
+              <span class="form-error" id="error-city"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Anything you'd like to tell us? <span style="opacity:0.5">(Optional)</span></label>
+              <textarea id="message" name="message" rows="3" placeholder="Tell us about your food supply needs or current challenges…"></textarea>
+            </div>
+            <div class="form-group checkbox-group">
+              <label class="checkbox-label" for="agree">
+                <input type="checkbox" id="agree" name="agree" required />
+                <span class="checkbox-custom"></span>
+                I agree to the <a href="#" class="link">Terms of Service</a> and <a href="#" class="link">Privacy Policy</a>
+              </label>
+              <span class="form-error" id="error-agree"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <span id="btn-text">Request Early Access</span>
+              <svg id="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              <span id="btn-spinner" class="spinner" style="display:none"></span>
+            </button>
+          </form>
+
+          <!-- Success State -->
+          <div id="success-state" class="success-state" style="display:none">
+            <div class="success-icon">🎉</div>
+            <h3>You're on the list!</h3>
+            <p>Thank you for joining FreshLink AI's early access waitlist. We'll reach out within <strong>24–48 hours</strong> with your onboarding details.</p>
+            <div class="success-id" id="access-id"></div>
+            <p class="success-note">Save this Access ID — you'll need it for priority onboarding.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">🌿</span>
+            <span class="logo-text">FreshLink <span class="logo-ai">AI</span></span>
+          </a>
+          <p>Transforming the food supply chain with artificial intelligence to eliminate waste and create value at every link.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" id="social-linkedin" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-link" id="social-twitter" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-link" id="social-instagram" aria-label="Instagram">▣</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Platform</h5>
+          <ul>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#benefits">Benefits</a></li>
+            <li><a href="#early-access">Early Access</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>For Business</h5>
+          <ul>
+            <li><a href="#">Suppliers</a></li>
+            <li><a href="#">Restaurants</a></li>
+            <li><a href="#">Hotels & Hospitality</a></li>
+            <li><a href="#">Catering Services</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 FreshLink AI. All rights reserved. Made with 💚 to fight food waste.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
